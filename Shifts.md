@@ -1,1 +1,1 @@
-Prueba
+[ReportData[applicationName=GITHUB_KEY, environment=des, platform=sscc-arteixo, messages=[ReportMessage[exception=Http Error 400, message=http bad request connecting to /private/api/service, count=10], ReportMessage[exception=Http Error 400, message=http bad request connecting to /private/api/users, count=5]]]]
