@@ -1,4 +1,4 @@
-##GITHUB_KEY sscc-arteixo des
+## GITHUB_KEY sscc-arteixo des
 | Exception | Message | Count |
 | --------- | ------- | ----- |
 | Http Error 400 | http bad request connecting to /private/api/service | 10 |
